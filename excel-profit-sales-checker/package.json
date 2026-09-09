@@ -1,5 +1,5 @@
 {
-  "name": "wjx",
+  "name": "excel-profit-sales-checker",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
@@ -8,7 +8,7 @@
   },
   "author": "",
   "license": "ISC",
-  "description": "",
+  "description": "校验 Excel 中利润与销售额的同比、环比，并生成标红错误的结果工作簿",
   "dependencies": {
     "exceljs": "^4.4.0"
   }
