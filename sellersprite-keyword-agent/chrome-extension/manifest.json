@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "卖家精灵 Agent 浏览器桥接",
+  "version": "0.4.0",
+  "description": "让本机 Codex App Server Agent 在日常 Chrome 中操作已登录的卖家精灵页面。",
+  "minimum_chrome_version": "116",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": [
+    "https://www.sellersprite.com/*",
+    "http://127.0.0.1:8001/*"
+  ],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "卖家精灵 Agent 浏览器桥接"
+  },
+  "options_page": "options.html",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' ws://127.0.0.1:8001 http://127.0.0.1:8001"
+  }
+}

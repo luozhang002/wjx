@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊选品评估"
+  short_description: "基于实时证据、利润模型、竞争格局和风险门槛筛选产品"
+  default_prompt: "使用 $evaluate-amazon-products 从零调研亚马逊产品机会，完成利润测算、风险筛查和候选排序。"

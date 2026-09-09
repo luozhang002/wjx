@@ -1,0 +1,4 @@
+interface:
+  display_name: "多渠道选品与供应链"
+  short_description: "三渠道选品、产品改良图解与每品2–3家国内供应商候选"
+  default_prompt: "使用 $discover-and-source-products 比较产品机会，分别核算 Amazon、TikTok Shop 和独立站经济性，为每个深挖产品提供参考图片与改良图解，并列出2–3家含1688店铺和公开商务联系入口的国内供应商，生成一体化PDF。"

@@ -1,0 +1,7 @@
+interface:
+  display_name: "卖家精灵 ASIN 关键词"
+  short_description: "批量反查 ASIN 核心大词、长尾词并保存本地广告参考报告"
+  default_prompt: "使用 $sellersprite-asin-keywords 查询这些 ASIN 的核心大词和长尾词，并保存为本地报告。"
+
+policy:
+  allow_implicit_invocation: true

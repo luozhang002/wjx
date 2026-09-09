@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>卖家精灵 Agent 浏览器桥接</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <div class="eyebrow">SELLERSPRITE AGENT BRIDGE</div>
+      <h1>连接日常 Chrome</h1>
+      <p class="lead">扩展只在卖家精灵域名内执行查询，通过本机回环地址连接 FastAPI，不读取或导出 Cookie。</p>
+
+      <section class="status-card">
+        <span id="status-dot"></span>
+        <div><small>连接状态</small><strong id="status-text">正在检查…</strong></div>
+      </section>
+
+      <form id="settings-form">
+        <label>
+          <span>本机 WebSocket 地址</span>
+          <input id="bridge-url" value="ws://127.0.0.1:8001/ws/browser-bridge" required />
+        </label>
+        <label>
+          <span>桥接 Token</span>
+          <input id="bridge-token" type="password" autocomplete="off" required />
+        </label>
+        <div class="actions">
+          <button type="button" id="detect">自动读取本机配置</button>
+          <button type="submit" class="primary">保存并连接</button>
+        </div>
+      </form>
+
+      <div id="notice" role="status"></div>
+      <div class="footer-actions">
+        <button id="open-sellersprite">打开卖家精灵</button>
+        <button id="reconnect">重新连接</button>
+      </div>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
+

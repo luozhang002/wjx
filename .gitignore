@@ -27,3 +27,20 @@ Thumbs.db
 *.rar
 *.tar.gz
 
+# Python、前端缓存与本地运行数据
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+.codex-uploads/
+.codex-app-server/
+.browser-profile/
+.browser-bridge-token
+outputs/
+.data/
+.vite/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
